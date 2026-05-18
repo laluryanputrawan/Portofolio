@@ -1,0 +1,1285 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio Lalu Ryan Putrawan — UI/UX Designer & Web Developer dari Mataram, NTB." />
+  <meta name="keywords" content="Lalu Ryan Putrawan, UI Designer, Web Developer, Portfolio, Figma, Laravel, Flutter" />
+  <meta name="author" content="Lalu Ryan Putrawan" />
+  <title>Lalu Ryan Putrawan — UI/UX Designer & Web Developer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- AOS Animation -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <!-- Devicons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== PRELOADER ===================== -->
+  <div id="preloader">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <div class="loader-text">Loading<span class="dots">...</span></div>
+    </div>
+  </div>
+
+  <!-- ===================== CURSOR ===================== -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-outline" id="cursor-outline"></div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="gradient-text" style="font-weight: 800; font-size: 1.5rem; letter-spacing: 1px;">raynnn</span>
+      </a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">
+          <i class="fas fa-moon" id="theme-icon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge" data-aos="fade-down" data-aos-delay="100"><span class="badge-dot"></span> Available for Opportunities</div>
+        <h1 class="hero-name" data-aos="fade-up" data-aos-delay="200">Hi, I'm<br><span class="gradient-text">Lalu Ryan Putrawan</span></h1>
+        <div class="hero-role" data-aos="fade-up" data-aos-delay="300"><span class="role-prefix">I'm a </span><span class="typed-text" id="typed-text"></span><span class="cursor-blink">|</span></div>
+        <p class="hero-desc" data-aos="fade-up" data-aos-delay="400">Lulusan Teknik Informatika yang bersemangat membangun pengalaman digital yang indah dan fungsional — melalui UI/UX Design dan Web Development.</p>
+        <div class="hero-cta" data-aos="fade-up" data-aos-delay="500">
+          <a href="#portfolio" class="btn btn-primary"><i class="fas fa-eye"></i> View Portfolio</a>
+          <a href="assets/cv-lalu-ryan-putrawan.pdf" download class="btn btn-glass"><i class="fas fa-download"></i> Download CV</a>
+          <a href="#contact" class="btn btn-outline"><i class="fas fa-paper-plane"></i> Contact Me</a>
+        </div>
+        <div class="hero-social" data-aos="fade-up" data-aos-delay="600">
+          <a href="https://github.com/laluryanputrawan" target="_blank" class="social-icon-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/laluryan-putrawan/" target="_blank" class="social-icon-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.instagram.com/ryaanyaaa" target="_blank" class="social-icon-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/6282340265536" target="_blank" class="social-icon-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="hero-right" data-aos="zoom-in" data-aos-delay="300">
+        <div class="hero-avatar">
+          <div class="avatar-img">
+            <img src="assets/profile.jpg" alt="Foto Profil Lalu Ryan Putrawan" id="profile-img" onerror="this.style.display='none'; document.getElementById('avatar-fallback').style.display='flex';" />
+            <div class="avatar-fallback" id="avatar-fallback"><i class="fas fa-user"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Who <span class="gradient-text">I Am</span></h2>
+        <p class="section-subtitle">Mahasiswa Teknik Informatika yang passionate di bidang UI/UX dan Web Development</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image-wrap" data-aos="fade-right" data-aos-delay="100">
+          <div class="about-img-card glass-card">
+            <img src="assets/profile.jpg" alt="Lalu Ryan Putrawan" style="width: 100%; height: 100%; object-fit: cover; border-radius: inherit;" />
+            <div class="about-img-badge">
+              <i class="fas fa-graduation-cap"></i>
+              <span>Lulus</span>
+            </div>
+          </div>
+          <div class="about-img-decoration"></div>
+        </div>
+
+        <div class="about-text" data-aos="fade-left" data-aos-delay="200">
+          <h3>UI/UX Designer & Web Developer — Mataram, NTB 🇮🇩</h3>
+          <p>
+            Hello! I am Lalu Ryan Putrawan, and I am called Ryan. Mataram University of Technology student. Currently I am focusing my interest in the fields of <strong>UI/UX Design</strong>.
+          </p>
+          <p>
+            I myself am a person who wants to learn new things, and problem solving is very thorough and organized, besides that I can also socialize in a team well for the goals that have been set. I have a pretty good understanding of basic web programming algorithms and Design.
+          </p>
+
+          <div class="about-info-grid">
+            <div class="info-item">
+              <span class="info-label"><i class="fas fa-envelope"></i> Email</span>
+              <span class="info-value">raeyennn@gmail.com</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label"><i class="fas fa-phone"></i> Phone</span>
+              <span class="info-value">+62 823 4-26 5536</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label"><i class="fas fa-map-marker-alt"></i> Location</span>
+              <span class="info-value">Mataram, NTB, Indonesia</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label"><i class="fas fa-briefcase"></i> Status</span>
+              <span class="info-value status-available">Open to Work</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label"><i class="fas fa-university"></i> University</span>
+              <span class="info-value">Universitas Teknologi Mataram</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label"><i class="fas fa-language"></i> Language</span>
+              <span class="info-value">Indonesia (Native), English</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Tech Stack</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+        <p class="section-subtitle">Tools dan teknologi yang saya gunakan sehari-hari</p>
+      </div>
+
+      <div class="skills-categories" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- Design Tools -->
+        <div class="skill-category glass-card">
+          <h3 class="category-title"><i class="fas fa-palette"></i> Design Tools</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-header">
+                <div class="skill-name"><i class="devicon-figma-plain colored"></i> Figma</div>
+                <span class="skill-percent">Expert</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <div class="skill-name"><i class="fas fa-bezier-curve" style="color:#FF61F6"></i> Adobe XD</div>
+                <span class="skill-percent">Intermediate</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <div class="skill-name"><i class="fas fa-paint-brush" style="color:#00C4CC"></i> Canva</div>
+                <span class="skill-percent">Expert</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <div class="skill-name"><i class="fas fa-vector-square" style="color:#007FFF"></i> CorelDRAW</div>
+                <span class="skill-percent">Beginner</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="30"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frontend -->
+        <div class="skill-category glass-card">
+          <h3 class="category-title"><i class="fas fa-desktop"></i> Frontend Development</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-header">
+                <div class="skill-name"><i class="devicon-html5-plain colored"></i> HTML5</div>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <div class="skill-name"><i class="devicon-css3-plain colored"></i> CSS3</div>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <div class="skill-name"><i class="devicon-javascript-plain colored"></i> JavaScript</div>
+                <span class="skill-percent">70%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <div class="skill-name"><i class="devicon-bootstrap-plain colored"></i> Bootstrap</div>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-category glass-card">
+          <h3 class="category-title"><i class="fas fa-server"></i> Backend Development</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-header">
+                <div class="skill-name"><i class="devicon-php-plain colored"></i> PHP</div>
+                <span class="skill-percent">75%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <div class="skill-name"><i class="devicon-laravel-plain colored"></i> Laravel</div>
+                <span class="skill-percent">65%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <div class="skill-name"><i class="devicon-mysql-plain colored"></i> MySQL</div>
+                <span class="skill-percent">75%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Other Skills -->
+        <div class="skill-category glass-card">
+          <h3 class="category-title"><i class="fas fa-star"></i> Other Skills</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-header">
+                <div class="skill-name"><i class="fas fa-file-word" style="color:#2B579A"></i> Microsoft Office</div>
+                <span class="skill-percent">Expert</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <div class="skill-name"><i class="fas fa-video" style="color:#00D4AA"></i> CapCut</div>
+                <span class="skill-percent">Intermediate</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <div class="skill-name"><i class="fas fa-users" style="color:#8B5CF6"></i> Team Leadership</div>
+                <span class="skill-percent">Good</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech Icon Grid -->
+      <div class="tech-grid" data-aos="fade-up" data-aos-delay="200">
+        <div class="tech-icon-item" title="Figma"><i class="devicon-figma-plain colored"></i><span>Figma</span></div>
+        <div class="tech-icon-item" title="HTML5"><i class="devicon-html5-plain colored"></i><span>HTML5</span></div>
+        <div class="tech-icon-item" title="CSS3"><i class="devicon-css3-plain colored"></i><span>CSS3</span></div>
+        <div class="tech-icon-item" title="JavaScript"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
+        <div class="tech-icon-item" title="Bootstrap"><i class="devicon-bootstrap-plain colored"></i><span>Bootstrap</span></div>
+        <div class="tech-icon-item" title="PHP"><i class="devicon-php-plain colored"></i><span>PHP</span></div>
+        <div class="tech-icon-item" title="Laravel"><i class="devicon-laravel-plain colored"></i><span>Laravel</span></div>
+        <div class="tech-icon-item" title="MySQL"><i class="devicon-mysql-plain colored"></i><span>MySQL</span></div>
+        <div class="tech-icon-item" title="Canva"><i class="fas fa-paint-brush" style="color:#00C4CC;font-size:2rem"></i><span>Canva</span></div>
+        <div class="tech-icon-item" title="MS Office"><i class="fas fa-file-word" style="color:#2B579A;font-size:2rem"></i><span>MS Office</span></div>
+        <div class="tech-icon-item" title="Git"><i class="devicon-git-plain colored"></i><span>Git</span></div>
+        <div class="tech-icon-item" title="VS Code"><i class="devicon-vscode-plain colored"></i><span>VS Code</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PORTFOLIO ===================== -->
+  <section id="portfolio" class="section portfolio-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">Karya-karya yang telah saya kerjakan selama perkuliahan dan freelance</p>
+      </div>
+
+      <!-- Filter -->
+      <div class="portfolio-filter" data-aos="fade-up" data-aos-delay="100">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Dev</button>
+        <button class="filter-btn" data-filter="ui">UI Design</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+      </div>
+
+      <!-- Cards -->
+      <div class="portfolio-grid" id="portfolio-grid">
+
+        <!-- Quick Top Up App -->
+        <div class="portfolio-card glass-card" data-category="ui" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-img">
+            <img src="assets/portfolio/quick-top-up.png" alt="Quick Top Up App" class="card-img-placeholder" style="width: 100%; height: 100%; object-fit: cover;" />
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn"><i class="fas fa-eye"></i> View Design</a>
+              <a href="#" class="overlay-btn overlay-btn--outline"><i class="fab fa-figma"></i> Figma File</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="tag">Figma</span><span class="tag">UI/UX</span><span class="tag">Mobile &amp; Web</span>
+            </div>
+            <h3 class="card-title">Quick Top Up — Diamond &amp; Game Account</h3>
+            <p class="card-desc">Aplikasi pembelian diamond game dan akun game (Capstone MSIB Batch 7). Bertindak sebagai Ketua tim dalam merancang dan membangun prototype mobile maupun web.</p>
+          </div>
+        </div>
+
+        <!-- Hotel Booking App - Raevel -->
+        <div class="portfolio-card glass-card" data-category="ui" data-aos="fade-up" data-aos-delay="150">
+          <div class="card-img">
+            <img src="assets/portfolio/raevel.jpg" alt="Raevel Hotel Booking" class="card-img-placeholder" style="width: 100%; height: 100%; object-fit: cover;" />
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn"><i class="fas fa-eye"></i> View Design</a>
+              <a href="#" class="overlay-btn overlay-btn--outline"><i class="fab fa-figma"></i> Figma File</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="tag">Figma</span><span class="tag">UI/UX</span><span class="tag">Praktikum</span>
+            </div>
+            <h3 class="card-title">Raevel — Hotel Booking App</h3>
+            <p class="card-desc">Aplikasi Pemesanan Hotel bernama Raevel. Dibuat saat Praktikum UI/UX Designer di PT Bisa Artifisial Indonesia (2024).</p>
+          </div>
+        </div>
+
+        <!-- Kedai Kopi Mobile UI -->
+        <div class="portfolio-card glass-card" data-category="mobile" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-img">
+            <div class="card-img-placeholder" style="background: linear-gradient(135deg, #3b1a00, #7c4000);">
+              <i class="fas fa-coffee"></i>
+            </div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn"><i class="fas fa-eye"></i> View Design</a>
+              <a href="#" class="overlay-btn overlay-btn--outline"><i class="fab fa-figma"></i> Figma File</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="tag">Figma</span><span class="tag">Mobile UI</span><span class="tag">RPL</span>
+            </div>
+            <h3 class="card-title">UI/UX Mobile — Kedai Kopi</h3>
+            <p class="card-desc">Desain UI/UX aplikasi pemesanan kedai kopi. Dikerjakan bersama 4 anggota tim dalam Mata Kuliah Rekayasa Perangkat Lunak (2024).</p>
+          </div>
+        </div>
+
+        <!-- Dashboard Data Barang -->
+        <div class="portfolio-card glass-card" data-category="web" data-aos="fade-up" data-aos-delay="250">
+          <div class="card-img">
+            <div class="card-img-placeholder dashboard-placeholder">
+              <i class="fas fa-boxes"></i>
+            </div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn"><i class="fas fa-eye"></i> View Project</a>
+              <a href="#" class="overlay-btn overlay-btn--outline"><i class="fab fa-github"></i> Source Code</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="tag">PHP</span><span class="tag">Bootstrap</span><span class="tag">MySQL</span>
+            </div>
+            <h3 class="card-title">Dashboard Data Barang</h3>
+            <p class="card-desc">Website manajemen data barang dibangun dengan PHP dan Bootstrap. Dikerjakan dalam Mata Kuliah Pemrograman Web (2023).</p>
+          </div>
+        </div>
+
+        <!-- Sistem Informasi Desa -->
+        <div class="portfolio-card glass-card" data-category="web" data-aos="fade-up" data-aos-delay="300">
+          <div class="card-img">
+            <div class="card-img-placeholder village-placeholder">
+              <i class="fas fa-landmark"></i>
+            </div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn"><i class="fas fa-eye"></i> View Project</a>
+              <a href="#" class="overlay-btn overlay-btn--outline"><i class="fab fa-github"></i> Source Code</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="tag">Laravel</span><span class="tag">Bootstrap</span><span class="tag">MySQL</span>
+            </div>
+            <h3 class="card-title">Sistem Informasi Desa</h3>
+            <p class="card-desc">Sistem informasi desa untuk pengelolaan data penduduk, pengajuan surat, dan administrasi desa secara digital.</p>
+          </div>
+        </div>
+
+        <!-- Velove Preloved -->
+        <div class="portfolio-card glass-card" data-category="web" data-aos="fade-up" data-aos-delay="350">
+          <div class="card-img">
+            <div class="card-img-placeholder" style="background: linear-gradient(135deg, #4a0e3a, #9a1865);">
+              <i class="fas fa-shopping-bag"></i>
+            </div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn"><i class="fas fa-eye"></i> View Project</a>
+              <a href="#" class="overlay-btn overlay-btn--outline"><i class="fab fa-github"></i> Source Code</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="tag">Laravel</span><span class="tag">Bootstrap</span><span class="tag">MySQL</span>
+            </div>
+            <h3 class="card-title">Velove — Preloved Marketplace</h3>
+            <p class="card-desc">Platform e-commerce untuk jual beli barang preloved dengan fitur manajemen produk, cart, dan sistem transaksi modern.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Journey</span>
+        <h2 class="section-title">My <span class="gradient-text">Experience</span></h2>
+        <p class="section-subtitle">Pengalaman project dan organisasi yang telah saya jalani</p>
+      </div>
+
+      <div class="timeline">
+
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="100">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <span class="timeline-year">2024</span>
+              <span class="timeline-badge">Web Development</span>
+            </div>
+            <h3>Full Stack Web Developer — Website Desa Karombo</h3>
+            <h4><i class="fas fa-laptop-code"></i> Project Desa</h4>
+            <p>Berhasil merancang dan membangun <strong>Website Informasi Desa Karombo</strong> untuk meningkatkan transparansi data dan digitalisasi pelayanan kepada masyarakat.</p>
+            <div class="timeline-tags">
+              <span class="tag">Web Dev</span><span class="tag">PHP</span><span class="tag">Digitalisasi</span>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="100">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <span class="timeline-year">2024</span>
+              <span class="timeline-badge">MSIB Batch 7</span>
+            </div>
+            <h3>UI/UX Designer — Project Capstone Lead</h3>
+            <h4><i class="fas fa-building"></i> PT Bisa Artifisial Indonesia</h4>
+            <p>Bertindak sebagai <strong>Ketua Kelompok</strong> Project Capstone dalam merancang, mendesain, dan membangun prototype aplikasi <strong>Quick Top Up</strong> (Pembelian Diamond Game dan Akun Game) — berbasis mobile dan web.</p>
+            <div class="timeline-tags">
+              <span class="tag">Figma</span><span class="tag">UI/UX</span><span class="tag">Team Lead</span><span class="tag">MSIB</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-left" data-aos-delay="200">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <span class="timeline-year">2024</span>
+            </div>
+            <h3>Praktikum UI/UX Designer</h3>
+            <h4><i class="fas fa-laptop"></i> PT Bisa Artifisial Indonesia</h4>
+            <p>Berhasil membuat desain aplikasi Pemesanan Hotel bernama <strong>Raevel</strong> menggunakan Figma dengan tampilan modern dan user-friendly.</p>
+            <div class="timeline-tags">
+              <span class="tag">Figma</span><span class="tag">Hotel Booking</span><span class="tag">Prototype</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="300">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <span class="timeline-year">2024</span>
+            </div>
+            <h3>UI/UX Designer — Mobile App Kedai Kopi</h3>
+            <h4><i class="fas fa-book"></i> Mata Kuliah Rekayasa Perangkat Lunak</h4>
+            <p>Melakukan analisis dan desain UI/UX aplikasi pemesanan kedai kopi menggunakan <strong>Figma</strong>. Bekerja sama dengan 4 anggota tim dalam membuat laporan akhir project.</p>
+            <div class="timeline-tags">
+              <span class="tag">Figma</span><span class="tag">Mobile UI</span><span class="tag">Kolaborasi</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-left" data-aos-delay="400">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <span class="timeline-year">2023</span>
+            </div>
+            <h3>Web Developer — Dashboard Data Barang</h3>
+            <h4><i class="fas fa-book"></i> Mata Kuliah Pemrograman Web</h4>
+            <p>Membangun website manajemen data barang dengan <strong>PHP</strong> dan <strong>Bootstrap</strong> untuk meningkatkan tampilan dan fungsionalitas sistem.</p>
+            <div class="timeline-tags">
+              <span class="tag">PHP</span><span class="tag">Bootstrap</span><span class="tag">MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="500">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <span class="timeline-year">2023 — 2024</span>
+            </div>
+            <h3>Anggota Aktif</h3>
+            <h4><i class="fas fa-users"></i> Ikatan Mahasiswa Pekat Dompu Mataram (IMPEDOM)</h4>
+            <p>Menyusun dan melaksanakan program kerja 1 periode. Mengawasi dan mengkoordinasi program kerja IMPEDOM serta menyusun strategi dan kebijakan organisasi untuk menciptakan sistem kerja yang lebih efektif.</p>
+            <div class="timeline-tags">
+              <span class="tag">Organisasi</span><span class="tag">Leadership</span><span class="tag">Program Kerja</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION ===================== -->
+  <section id="education" class="section education-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Background</span>
+        <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+        <p class="section-subtitle">Riwayat pendidikan dan perjalanan akademis saya</p>
+      </div>
+
+      <div class="timeline">
+
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="100">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <span class="timeline-year">Sep 2022 — Sekarang</span>
+              <span class="timeline-badge">Aktif</span>
+            </div>
+            <h3>S1 — Teknik Informatika</h3>
+            <h4><i class="fas fa-university"></i> Universitas Teknologi Mataram</h4>
+            <p>Lulusan di Fakultas Teknologi Informasi dan Komunikasi, Jurusan Teknik Informatika. Fokus pada pengembangan software, web development, dan UI/UX design.</p>
+            <div class="timeline-tags">
+              <span class="tag"></span><span class="tag">Teknik Informatika</span><span class="tag">Aktif</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-left" data-aos-delay="200">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <span class="timeline-year">Sep — Des 2024</span>
+              <span class="timeline-badge">Lulus</span>
+            </div>
+            <h3>Program Studi Independen Bersertifikat (MSIB) — Batch 7</h3>
+            <h4><i class="fas fa-building"></i> PT Bisa Artifisial Indonesia — BISA AI ACADEMY</h4>
+            <p>Mengikuti program MSIB Batch 7 dengan konsentrasi <strong>UI/UX Design</strong> di BISA AI Academy. Menyelesaikan project capstone berupa aplikasi Quick Top Up sebagai Ketua Tim.</p>
+            <div class="timeline-tags">
+              <span class="tag">MSIB Batch 7</span><span class="tag">UI/UX Design</span><span class="tag">Kampus Merdeka</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CERTIFICATES ===================== -->
+  <section id="certificates" class="section certs-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Credentials</span>
+        <h2 class="section-title">My <span class="gradient-text">Certificates</span></h2>
+        <p class="section-subtitle">Sertifikasi yang memvalidasi kemampuan saya di bidang UI/UX</p>
+      </div>
+
+      <div class="certs-grid">
+
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="100" 
+             data-cert-img="assets/sertifikat/cert-myskill-figma.png"
+             data-cert-title="Skill Specialization — Figma for UI/UX Design"
+             data-cert-platform="MySkill"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #6d28d9, #9333ea);"><i class="fas fa-pencil-ruler"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">MySkill</span>
+            <h3 class="cert-title">Skill Specialization — Figma for UI/UX Design</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="150"
+             data-cert-img="assets/sertifikat/cert-bisaai-webinar.jpg"
+             data-cert-title="Certification Sebagai Pemateri Webinar"
+             data-cert-platform="Bisa AI Academy"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #0e7490, #0891b2);"><i class="fas fa-chalkboard-teacher"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Bisa AI Academy</span>
+            <h3 class="cert-title">Certification Sebagai Pemateri Webinar</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="200"
+             data-cert-img="assets/sertifikat/cert-stemsel-uiux.png"
+             data-cert-title="STEMSEL UI/UX Associate"
+             data-cert-platform="STEMSEL Foundation"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #065f46, #059669);"><i class="fas fa-award"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">STEMSEL Foundation</span>
+            <h3 class="cert-title">STEMSEL UI/UX Associate</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="250"
+             data-cert-img="assets/sertifikat/cert-msib-kampusmerdeka.png"
+             data-cert-title="Studi Independent Bersertifikat (MSIB Batch 7)"
+             data-cert-platform="Kampus Merdeka"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #7c2d12, #c2410c);"><i class="fas fa-graduation-cap"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Kampus Merdeka</span>
+            <h3 class="cert-title">Studi Independent Bersertifikat (MSIB Batch 7)</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="300"
+             data-cert-img="assets/sertifikat/cert-brin.png"
+             data-cert-title="Webinar PRSDI Seri #11 Tahun 2025"
+             data-cert-platform="BRIN"
+             data-cert-year="2025">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #b91c1c, #991b1b);"><i class="fas fa-chart-line"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">BRIN</span>
+            <h3 class="cert-title">Webinar PRSDI Seri #11 Tahun 2025</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2025</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+
+
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="350"
+             data-cert-img="assets/sertifikat/ai-art-design-for-beginners.png"
+             data-cert-title="AI Art Design For Beginners"
+             data-cert-platform="Bisa AI Academy"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #0e7490, #0891b2);"><i class="fas fa-certificate"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Bisa AI Academy</span>
+            <h3 class="cert-title">AI Art Design For Beginners</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="400"
+             data-cert-img="assets/sertifikat/ai-game-development.png"
+             data-cert-title="AI Game Development"
+             data-cert-platform="Bisa AI Academy"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #0e7490, #0891b2);"><i class="fas fa-certificate"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Bisa AI Academy</span>
+            <h3 class="cert-title">AI Game Development</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="450"
+             data-cert-img="assets/sertifikat/basic-adobe-photoshopn-cc.png"
+             data-cert-title="Basic Adobe Photoshopn CC"
+             data-cert-platform="Bisa AI Academy"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #0e7490, #0891b2);"><i class="fas fa-certificate"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Bisa AI Academy</span>
+            <h3 class="cert-title">Basic Adobe Photoshopn CC</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="500"
+             data-cert-img="assets/sertifikat/basic-tools-online-graphic-desain-canva.png"
+             data-cert-title="Basic Tools Online Graphic Desain Canva"
+             data-cert-platform="Bisa AI Academy"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #0e7490, #0891b2);"><i class="fas fa-certificate"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Bisa AI Academy</span>
+            <h3 class="cert-title">Basic Tools Online Graphic Desain Canva</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="100"
+             data-cert-img="assets/sertifikat/basic-video-editing--mobile-aplikasi-capcut.png"
+             data-cert-title="Basic Video Editing  Mobile Aplikasi Capcut"
+             data-cert-platform="Bisa AI Academy"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #0e7490, #0891b2);"><i class="fas fa-certificate"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Bisa AI Academy</span>
+            <h3 class="cert-title">Basic Video Editing  Mobile Aplikasi Capcut</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="150"
+             data-cert-img="assets/sertifikat/fundamental-tipografi-dalam-desain-grafis.png"
+             data-cert-title="Fundamental Tipografi Dalam Desain Grafis"
+             data-cert-platform="Bisa AI Academy"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #0e7490, #0891b2);"><i class="fas fa-certificate"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Bisa AI Academy</span>
+            <h3 class="cert-title">Fundamental Tipografi Dalam Desain Grafis</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="200"
+             data-cert-img="assets/sertifikat/fundamental-ux-design-mempersiapkan-karir-sebagai-ux-karir.png"
+             data-cert-title="Fundamental UX Design Mempersiapkan Karir Sebagai UX Karir"
+             data-cert-platform="Bisa AI Academy"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #0e7490, #0891b2);"><i class="fas fa-certificate"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Bisa AI Academy</span>
+            <h3 class="cert-title">Fundamental UX Design Mempersiapkan Karir Sebagai UX Karir</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="250"
+             data-cert-img="assets/sertifikat/implementasi-buseniss-model-canvas-(bmc)-pada-bisnis-canvas.png"
+             data-cert-title="Implementasi Buseniss Model Canvas (BMC) Pada Bisnis Canvas"
+             data-cert-platform="Bisa AI Academy"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #0e7490, #0891b2);"><i class="fas fa-certificate"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Bisa AI Academy</span>
+            <h3 class="cert-title">Implementasi Buseniss Model Canvas (BMC) Pada Bisnis Canvas</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="300"
+             data-cert-img="assets/sertifikat/introduction-to-gamifikasi.png"
+             data-cert-title="Introduction To Gamifikasi"
+             data-cert-platform="Bisa AI Academy"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #0e7490, #0891b2);"><i class="fas fa-certificate"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Bisa AI Academy</span>
+            <h3 class="cert-title">Introduction To Gamifikasi</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="350"
+             data-cert-img="assets/sertifikat/komunikasi-interpersonal-dalam-bisnis.png"
+             data-cert-title="Komunikasi Interpersonal Dalam Bisnis"
+             data-cert-platform="Bisa AI Academy"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #0e7490, #0891b2);"><i class="fas fa-certificate"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Bisa AI Academy</span>
+            <h3 class="cert-title">Komunikasi Interpersonal Dalam Bisnis</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="400"
+             data-cert-img="assets/sertifikat/memahami-herarki-visual-dalam-design.png"
+             data-cert-title="Memahami Herarki Visual Dalam Design"
+             data-cert-platform="Bisa AI Academy"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #0e7490, #0891b2);"><i class="fas fa-certificate"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Bisa AI Academy</span>
+            <h3 class="cert-title">Memahami Herarki Visual Dalam Design</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="450"
+             data-cert-img="assets/sertifikat/membuat-design-website-yang-seo-friendly.png"
+             data-cert-title="Membuat Design Website Yang SEO Friendly"
+             data-cert-platform="Bisa AI Academy"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #0e7490, #0891b2);"><i class="fas fa-certificate"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Bisa AI Academy</span>
+            <h3 class="cert-title">Membuat Design Website Yang SEO Friendly</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="500"
+             data-cert-img="assets/sertifikat/pembuatan-ui-aplikasi-figma.png"
+             data-cert-title="Pembuatan UI Aplikasi Figma"
+             data-cert-platform="Bisa AI Academy"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #0e7490, #0891b2);"><i class="fas fa-certificate"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Bisa AI Academy</span>
+            <h3 class="cert-title">Pembuatan UI Aplikasi Figma</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="100"
+             data-cert-img="assets/sertifikat/pengantar-desain-kreatif.png"
+             data-cert-title="Pengantar Desain Kreatif"
+             data-cert-platform="Bisa AI Academy"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #0e7490, #0891b2);"><i class="fas fa-certificate"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Bisa AI Academy</span>
+            <h3 class="cert-title">Pengantar Desain Kreatif</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="150"
+             data-cert-img="assets/sertifikat/prototype-ux-aplikasi-mobile.png"
+             data-cert-title="Prototype UX Aplikasi Mobile"
+             data-cert-platform="Bisa AI Academy"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #0e7490, #0891b2);"><i class="fas fa-certificate"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Bisa AI Academy</span>
+            <h3 class="cert-title">Prototype UX Aplikasi Mobile</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="200"
+             data-cert-img="assets/sertifikat/seleksi-msib.png"
+             data-cert-title="Seleksi MSIB"
+             data-cert-platform="Kampus Merdeka"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #0e7490, #0891b2);"><i class="fas fa-certificate"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Kampus Merdeka</span>
+            <h3 class="cert-title">Seleksi MSIB</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="250"
+             data-cert-img="assets/sertifikat/teknik-survei-koesioner-dan-wawancara-dalam-ux-research.png"
+             data-cert-title="Teknik Survei Koesioner Dan Wawancara Dalam UX Research"
+             data-cert-platform="Bisa AI Academy"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #0e7490, #0891b2);"><i class="fas fa-certificate"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">Bisa AI Academy</span>
+            <h3 class="cert-title">Teknik Survei Koesioner Dan Wawancara Dalam UX Research</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+
+
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="250"
+             data-cert-img="assets/sertifikat/cert-bisaai-penyelesaian.png"
+             data-cert-title="Sertifikat Penyelesaian UI/UX SIB Batch 7"
+             data-cert-platform="BISA AI"
+             data-cert-year="2024">
+          <div class="cert-icon" style="background: linear-gradient(135deg, #1e3a8a, #1d4ed8);"><i class="fas fa-award"></i></div>
+          <div class="cert-body">
+            <span class="cert-platform">BISA AI</span>
+            <h3 class="cert-title">Sertifikat Penyelesaian UI/UX SIB Batch 7</h3>
+            <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+          </div>
+          <button class="cert-link" onclick="openCertModal(this.closest('.cert-card'))">
+            <i class="fas fa-eye"></i> Lihat Sertifikat
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section id="services" class="section services-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I Do</span>
+        <h2 class="section-title">My <span class="gradient-text">Services</span></h2>
+        <p class="section-subtitle">Layanan profesional yang dapat saya bantu untuk kebutuhan Anda</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+          <h3>UI/UX Design</h3>
+          <p>Merancang antarmuka yang indah dan intuitif menggunakan Figma. Dari wireframe hingga prototype interaktif yang siap handoff ke developer.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Wireframing &amp; Prototyping</li>
+            <li><i class="fas fa-check"></i> Mobile App Design</li>
+            <li><i class="fas fa-check"></i> Design System</li>
+          </ul>
+        </div>
+
+        <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="service-icon"><i class="fas fa-globe"></i></div>
+          <h3>Website Development</h3>
+          <p>Membangun website responsif dan modern menggunakan PHP, Laravel, Bootstrap, dan HTML/CSS/JavaScript yang performan dan clean.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Full-Stack Web App</li>
+            <li><i class="fas fa-check"></i> CRUD & Admin Panel</li>
+            <li><i class="fas fa-check"></i> Database Design</li>
+          </ul>
+        </div>
+
+        <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-icon"><i class="fas fa-file-alt"></i></div>
+          <h3>Landing Page Design</h3>
+          <p>Mendesain landing page modern yang menarik, cepat diakses, dan mampu mengkonversi pengunjung menjadi pelanggan potensial.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Conversion Focused</li>
+            <li><i class="fas fa-check"></i> Responsive Design</li>
+            <li><i class="fas fa-check"></i> SEO Friendly</li>
+          </ul>
+        </div>
+
+        <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="service-icon"><i class="fas fa-chart-bar"></i></div>
+          <h3>Dashboard Admin Design</h3>
+          <p>Merancang dan membangun dashboard admin yang clean, informatif, dan mudah digunakan untuk berbagai kebutuhan bisnis.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Data Visualization</li>
+            <li><i class="fas fa-check"></i> User Management</li>
+            <li><i class="fas fa-check"></i> Report Generation</li>
+          </ul>
+        </div>
+
+        <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3>Mobile UI Design</h3>
+          <p>Mendesain antarmuka aplikasi mobile yang modern dan engaging mengikuti panduan desain iOS dan Android menggunakan Figma.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> iOS &amp; Android UI</li>
+            <li><i class="fas fa-check"></i> Interactive Prototype</li>
+            <li><i class="fas fa-check"></i> Component Library</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section id="testimonials" class="section testimonials-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Feedback</span>
+        <h2 class="section-title">What People <span class="gradient-text">Say</span></h2>
+        <p class="section-subtitle">Feedback dari rekan dan pembimbing yang telah bekerja sama</p>
+      </div>
+
+      <div class="testimonials-wrapper" data-aos="fade-up" data-aos-delay="100">
+        <div class="testimonials-track" id="testimonials-track">
+
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="testimonial-text">Ryan adalah pemimpin tim yang luar biasa dalam project capstone! Kemampuannya dalam memimpin, merancang UI/UX, dan mengkoordinasi tim sangat membantu kelancaran project Quick Top Up kami.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar"><i class="fas fa-user"></i></div>
+              <div class="author-info">
+                <h4>Rekan Tim MSIB</h4>
+                <span>Cohort MSIB Batch 7 — Bisa AI Academy</span>
+              </div>
+              <div class="test-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="testimonial-text">Desain UI/UX yang Ryan buat sangat profesional dan user-friendly. Perhatian terhadap detail dan kemampuannya menggunakan Figma sangat mengesankan untuk mahasiswa tingkat 2.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar"><i class="fas fa-user"></i></div>
+              <div class="author-info">
+                <h4>Dosen Pembimbing</h4>
+                <span>Universitas Teknologi Mataram</span>
+              </div>
+              <div class="test-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="testimonial-text">Ryan adalah anggota yang aktif dan penuh inisiatif dalam organisasi. Selalu memberikan ide-ide segar dan bertanggung jawab dalam setiap program kerja yang diembannya.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar"><i class="fas fa-user"></i></div>
+              <div class="author-info">
+                <h4>Ketua Organisasi</h4>
+                <span>Ikatan Mahasiswa Pekat Dompu Mataram</span>
+              </div>
+              <div class="test-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="testimonial-controls">
+          <button class="test-btn" id="test-prev"><i class="fas fa-chevron-left"></i></button>
+          <div class="test-dots" id="test-dots"></div>
+          <button class="test-btn" id="test-next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+        <p class="section-subtitle">Punya project menarik atau kesempatan kolaborasi? Yuk ngobrol!</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right" data-aos-delay="100">
+          <h3>Mari Bekerja Sama!</h3>
+          <p>Saya terbuka untuk kesempatan magang, freelance, project kolaborasi, dan posisi full-time. Jangan ragu untuk menghubungi saya!</p>
+
+          <div class="contact-items">
+            <a href="mailto:raeyennn@gmail.com" class="contact-item glass-card">
+              <div class="contact-icon email-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-detail">
+                <span>Email</span>
+                <strong>raeyennn@gmail.com</strong>
+              </div>
+            </a>
+            <a href="https://wa.me/6282340265536" class="contact-item glass-card" target="_blank">
+              <div class="contact-icon wa-icon"><i class="fab fa-whatsapp"></i></div>
+              <div class="contact-detail">
+                <span>WhatsApp</span>
+                <strong>+62 823 4026 5536</strong>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/laluryan-putrawan" class="contact-item glass-card" target="_blank">
+              <div class="contact-icon linkedin-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div class="contact-detail">
+                <span>LinkedIn</span>
+                <strong>laluryan-putrawan</strong>
+              </div>
+            </a>
+            <a href="https://github.com/laluryan" class="contact-item glass-card" target="_blank">
+              <div class="contact-icon github-icon"><i class="fab fa-github"></i></div>
+              <div class="contact-detail">
+                <span>GitHub</span>
+                <strong>github.com/laluryan</strong>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap" data-aos="fade-left" data-aos-delay="200">
+          <form class="contact-form glass-card" id="contact-form">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <div class="input-wrap">
+                <i class="fas fa-user"></i>
+                <input type="text" id="name" name="name" placeholder="Nama lengkap Anda" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <div class="input-wrap">
+                <i class="fas fa-envelope"></i>
+                <input type="email" id="email" name="email" placeholder="email@contoh.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <div class="input-wrap">
+                <i class="fas fa-tag"></i>
+                <input type="text" id="subject" name="subject" placeholder="Perihal pesan Anda" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <div class="input-wrap textarea-wrap">
+                <i class="fas fa-comment"></i>
+                <textarea id="message" name="message" rows="5" placeholder="Ceritakan project atau kebutuhan Anda..." required></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <i class="fas fa-paper-plane"></i> Kirim Pesan
+            </button>
+            <div class="form-success" id="form-success">
+              <i class="fas fa-check-circle"></i> Pesan terkirim! Saya akan segera membalas.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-orb"></div>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="gradient-text" style="font-weight: 800; font-size: 1.8rem; letter-spacing: 1px;">raynnn</span>
+        </div>
+        <p class="footer-tagline">UI/UX Designer &amp; Web Developer — Mataram, NTB, Indonesia</p>
+
+        <div class="footer-socials">
+          <a href="https://github.com/laluryanputrawan" target="_blank" class="footer-social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/laluryan-putrawan/" target="_blank" class="footer-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.instagram.com/ryaanyaaa" target="_blank" class="footer-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/6282340265536" target="_blank" class="footer-social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 <span class="gradient-text">Lalu Ryan Putrawan</span>. All rights reserved. Made with <i class="fas fa-heart" style="color:#f43f5e"></i> dari Mataram, NTB</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- ===================== CERTIFICATE MODAL ===================== -->
+  <div id="cert-modal" class="cert-modal-overlay" onclick="closeCertModal(event)">
+    <div class="cert-modal-box">
+      <button class="cert-modal-close" onclick="closeCertModalBtn()"><i class="fas fa-times"></i></button>
+      <div class="cert-modal-header">
+        <div class="cert-modal-platform" id="modal-platform"></div>
+        <h3 class="cert-modal-title" id="modal-title"></h3>
+        <span class="cert-modal-year" id="modal-year"></span>
+      </div>
+      <div class="cert-modal-img-wrap">
+        <img id="modal-cert-img" src="" alt="Sertifikat" />
+        <div class="cert-modal-placeholder" id="modal-placeholder">
+          <i class="fas fa-certificate"></i>
+          <p>Gambar sertifikat belum tersedia.</p>
+          <small>Letakkan file gambar di folder <code>assets/sertifikat/</code></small>
+        </div>
+      </div>
+      <div class="cert-modal-actions">
+        <a id="modal-download" href="#" download class="btn btn-primary">
+          <i class="fas fa-download"></i> Download Sertifikat
+        </a>
+        <button onclick="closeCertModalBtn()" class="btn btn-glass">
+          <i class="fas fa-times"></i> Tutup
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- Main JS -->
+  <script src="script.js"></script>
+</body>
+</html>
