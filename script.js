@@ -138,7 +138,7 @@ function initAnimations() {
 })();
 
 // ============================================================
-// DARK / LIGHT MODE TOGGLE
+// DARK / LIGHT MODE TOGGLE (CIRCULAR RIPPLE, VIEW TRANSITION & SPARKS)
 // ============================================================
 (function initTheme() {
   const toggle = document.getElementById('theme-toggle');
@@ -149,16 +149,99 @@ function initAnimations() {
   html.setAttribute('data-theme', saved);
   updateIcon(saved);
 
-  toggle.addEventListener('click', () => {
-    const current = html.getAttribute('data-theme');
+  toggle.addEventListener('click', (e) => {
+    const current = html.getAttribute('data-theme') || 'dark';
     const next = current === 'dark' ? 'light' : 'dark';
-    html.setAttribute('data-theme', next);
-    localStorage.setItem('theme', next);
-    updateIcon(next);
+
+    // 1. Icon spin & flip
+    if (icon) {
+      icon.classList.remove('theme-icon-spin');
+      void icon.offsetWidth;
+      icon.classList.add('theme-icon-spin');
+    }
+
+    // 2. Radial sparks burst
+    createSparks(next);
+
+    // 3. Circular ripple reveal
+    const rect = toggle.getBoundingClientRect();
+    const x = e.clientX || (rect.left + rect.width / 2);
+    const y = e.clientY || (rect.top + rect.height / 2);
+
+    if (document.startViewTransition) {
+      const endRadius = Math.hypot(
+        Math.max(x, window.innerWidth - x),
+        Math.max(y, window.innerHeight - y)
+      );
+
+      const transition = document.startViewTransition(() => {
+        html.setAttribute('data-theme', next);
+        localStorage.setItem('theme', next);
+        updateIcon(next);
+      });
+
+      transition.ready.then(() => {
+        const clipPath = [
+          `circle(0px at ${x}px ${y}px)`,
+          `circle(${endRadius}px at ${x}px ${y}px)`
+        ];
+        document.documentElement.animate(
+          {
+            clipPath: clipPath
+          },
+          {
+            duration: 650,
+            easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+            pseudoElement: '::view-transition-new(root)'
+          }
+        );
+      });
+    } else {
+      createRippleFallback(x, y, next);
+      html.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+      setTimeout(() => updateIcon(next), 150);
+    }
   });
 
   function updateIcon(theme) {
+    if (!icon) return;
     icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+  }
+
+  function createSparks(next) {
+    const rect = toggle.getBoundingClientRect();
+    const x = rect.left + rect.width / 2;
+    const y = rect.top + rect.height / 2;
+    const colors = next === 'light'
+      ? ['#f59e0b', '#fbbf24', '#38bdf8', '#a78bfa', '#ec4899', '#fde047']
+      : ['#818cf8', '#38bdf8', '#c084fc', '#e0e7ff', '#a78bfa', '#67e8f9'];
+
+    for (let i = 0; i < 10; i++) {
+      const spark = document.createElement('span');
+      spark.className = 'theme-spark';
+      const angle = (i / 10) * Math.PI * 2 + (Math.random() * 0.25 - 0.12);
+      const dist = 32 + Math.random() * 22;
+      const sx = Math.cos(angle) * dist;
+      const sy = Math.sin(angle) * dist;
+      spark.style.setProperty('--sx', `${sx}px`);
+      spark.style.setProperty('--sy', `${sy}px`);
+      spark.style.left = `${x}px`;
+      spark.style.top = `${y}px`;
+      spark.style.backgroundColor = colors[i % colors.length];
+      document.body.appendChild(spark);
+      setTimeout(() => spark.remove(), 600);
+    }
+  }
+
+  function createRippleFallback(x, y, next) {
+    const ripple = document.createElement('div');
+    ripple.className = 'theme-fallback-ripple';
+    ripple.style.left = `${x}px`;
+    ripple.style.top = `${y}px`;
+    ripple.style.background = next === 'dark' ? '#080c18' : '#e8ecf6';
+    document.body.appendChild(ripple);
+    setTimeout(() => ripple.remove(), 700);
   }
 })();
 
@@ -587,3 +670,38 @@ document.addEventListener('keydown', (e) => {
     }
   }
 });
+
+// ============================================================
+// INTERACTIVE 3D CARD TILT & MOUSE SPECULAR SHINE
+// ============================================================
+(function initCardTilt() {
+  if (window.matchMedia('(pointer: coarse)').matches) return;
+
+  const tiltCards = document.querySelectorAll(
+    '.portfolio-card, .cert-card, .skill-category, .service-card, .timeline-content'
+  );
+
+  tiltCards.forEach(card => {
+    card.addEventListener('mousemove', (e) => {
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const centerX = rect.width / 2;
+      const centerY = rect.height / 2;
+
+      // Subtle 3D tilt
+      const rotateX = ((y - centerY) / centerY) * -6;
+      const rotateY = ((x - centerX) / centerX) * 6;
+
+      card.style.transform = `perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-4px)`;
+      card.style.setProperty('--mouse-x', `${x}px`);
+      card.style.setProperty('--mouse-y', `${y}px`);
+    });
+
+    card.addEventListener('mouseleave', () => {
+      card.style.transform = '';
+      card.style.removeProperty('--mouse-x');
+      card.style.removeProperty('--mouse-y');
+    });
+  });
+})();
